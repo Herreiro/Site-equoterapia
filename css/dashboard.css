@@ -1,0 +1,148 @@
+/* Reset simples */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #3498db;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background-color: #3498db;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s, box-shadow 0.2s, transform 0.1s;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  background-color: #2980b9;
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+header nav a:active {
+  transform: scale(0.97);
+}
+
+header nav a.sair {
+  background-color: #e74c3c;
+}
+
+header nav a.sair:hover {
+  background-color: #c0392b;
+}
+
+/* Main */
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+  margin-bottom: 15px;
+  color: #3498db;
+}
+
+main p {
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+/* Painel links bonitos */
+.painel-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.painel-links a {
+  text-decoration: none;
+  background-color: #3498db;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s, box-shadow 0.2s, transform 0.1s;
+  font-weight: 500;
+}
+
+.painel-links a:hover {
+  background-color: #2980b9;
+  box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+}
+
+.painel-links a:active {
+  transform: scale(0.97);
+}
+
+.painel-links a.sair {
+  background-color: #e74c3c;
+}
+
+.painel-links a.sair:hover {
+  background-color: #c0392b;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #ddd;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 30px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header nav {
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+
+  header nav a {
+    margin-left: 0;
+    margin-right: 10px;
+    margin-top: 10px;
+  }
+}

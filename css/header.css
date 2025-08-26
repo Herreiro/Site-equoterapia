@@ -1,0 +1,59 @@
+/* =========================
+   style.css - Estilos do Cabeçalho
+   ========================= */
+
+/* Variáveis globais do header */
+:root {
+  --primary: #2c3e50;
+  --secondary: #3498db;
+  --radius: 8px;
+  --shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow);
+}
+
+header .logo img {
+  height: 55px;
+}
+
+/* Navegação */
+header nav {
+  display: flex;
+  gap: 25px;
+}
+
+header nav a {
+  text-decoration: none;
+  color: var(--primary);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: var(--secondary);
+}
+
+/* Botão de login */
+header .login,
+header .login-btn {
+  background: var(--secondary);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+header .login:hover,
+header .login-btn:hover {
+  background: #2980b9;
+}
